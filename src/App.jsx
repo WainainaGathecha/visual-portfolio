@@ -13,10 +13,10 @@ export default function App() {
       <Navbar />
       <main>
         <Hero />
-        <About />
         <Projects />
         <Services />
         <Testimonials />
+        <About />
         <Contact />
         
       </main>
