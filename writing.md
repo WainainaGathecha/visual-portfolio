@@ -163,7 +163,7 @@ What makes this great:
 
 Writing style: conversational, thoughtful and authentic
 
-Suitable for when you want visitors to understand not just what you do but also how you think about development.
+Suitable for personal branding
 
 **3. Value-driven introduction**
 
@@ -179,7 +179,7 @@ What make this great:
 
 Writing style: Purposeful, business-oriented and outcome-dirven
 
-Suitable for attracting freelance clients or working with startups
+Suitable for freelance
 
 **4. Learning-oriented introduction**
 
@@ -196,7 +196,7 @@ What makes this great:
 
 Writing style: reflective, humble and forward-looking
 
-Suitable for developers building their portfolios while transistioning into professional opportunities.
+Suitable for early-career developers
 
 **5. Technically-focused introduction**
 
@@ -230,4 +230,13 @@ What makes it great:
 
 Writing style: Minimalist, intentional and confident
 
-Suitable for minimalist portfolio layouts
+Suitable for design-focused portfolio layouts
+
+#### Writing principles
+
+1. Specificity over generic statements
+2. Show your thinking not just your enthusiasm
+3. Use active language - verbs like build, explore, develop, create, design, implement and improve make your writing more direct and confident.
+4. Don't oversell yourself - confidence and honesty are a much stronger combination
+5. Make every sentence earn its place - your introduction should not duplicate your skills section, project descriptions or biography.
+
