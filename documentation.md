@@ -4,24 +4,27 @@
 - Decoupled, schema-driven data stores
 - Fixed multi-state Navbar complete with an automated class-driven Theme Switcher
 
-## Suggested Features
+**Proposed Changes**
 
-- Change project name
+- New project name
+- Hero image too big
 
-## Bugs
+**Suggested features**
 
-### 1. Hero Section
+- Implement a Writing section
 
- **Title**
+## Hero Section
+
+ **Bugs**
 
 - title lacks clarity 
 - fails to capture user's attention
 
-### 2. Projects Section
+## Projects Section
 
 - Visual projects presentation lacks sauce
 
-### 3. About Section
+## About Section
 
 - positioned above projects 
 
@@ -29,3 +32,6 @@
 
 - place About section below projects section - success
 
+## Writing Section
+
+- Implement writing.md for documentation
