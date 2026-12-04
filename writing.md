@@ -215,7 +215,7 @@ Writing style: Technical, informative and focused
 
 Suitable for targeting technical recruiters and engineering teams
 
-6. The minimalist introduction 
+**6. The minimalist introduction**
 
 Example
 
