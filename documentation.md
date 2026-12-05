@@ -8,6 +8,7 @@
 
 - New project name
 - Hero image too big
+- Change theme
 
 **Suggested features**
 
