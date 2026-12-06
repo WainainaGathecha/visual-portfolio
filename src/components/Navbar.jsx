@@ -27,7 +27,7 @@ export default function Navbar() {
                             <a 
                                 href={`#${link.id}`}
                                 aria-current={active === link.id ? 'location' : undefined}
-                                className='text-xs font-medium text-brand-dark-bg/60 transition-colors hover:text-brand-dark-bg aria-[current=location]:text-brand-forest md:text-sm dark:text-brand-light-bg/60 dark:hover:text-brand-light-bg dark:aria[current=location]:text-brand-lime-accent'
+                                className='text-xs font-medium text-brand-dark-bg/60 transition-colors hover:text-brand-dark-bg aria-[current=location]:text-brand-forest md:text-sm dark:text-brand-light-bg/60 dark:hover:text-brand-light-bg dark:aria-[current=location]:text-brand-lime-accent'
                             >
                                 {link.label}
                             </a>
