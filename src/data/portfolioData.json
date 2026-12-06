@@ -18,7 +18,7 @@
     "title": "Building for the web, one thoughtful experience at a time.",
     "subtitle": "I'm a frontend developer based in Nairobi, focused on building responsive, intuitive, and accessible web experinces. I enjoy translating ideas into functional interfaces, exploring modern web technologies and continuously refining my approach to writing clean, maintainable code",
     "primaryCta": { "label": "View My Work", "href": "#projects" },
-    "secondaryCta": { "label": "Download Resume", "href": "src/assets/wainaina_gathecha_cv.pdf" },
+    "secondaryCta": { "label": "Download Resume", "href": "public/wainaina_gathecha_cv.pdf" },
     "image": {
       "src": "/hero-1200.png",
       "alt": "A photo of Peter Wainaina at the office",
