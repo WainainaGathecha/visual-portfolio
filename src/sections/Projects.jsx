@@ -56,7 +56,7 @@ export default function Projects() {
                                 </p>
 
                                 <ul className="mt-4 flex flex-wrap gap-2">
-                                    {projects.tags?.map((tag) => (
+                                    {project.tags?.map((tag) => (
                                         <li key={tag}>
                                             <Tag>{tag}</Tag>
                                         </li>
